@@ -144,7 +144,7 @@
             "id": 1174441422,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T18:36:03Z",
+            "last_commit": "2026-11-28T12:40:15Z",
             "open_issues": 0,
             "owner": "Vaquill-AI",
             "repo": "vaquill-mcp",
@@ -393,11 +393,11 @@
                 "id": 1138989235,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T14:28:42Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-28T15:13:41Z",
+                "open_issues": 25,
                 "owner": "AI-WorkDeck",
                 "repo": "aiworkdeck",
-                "stars": 190,
+                "stars": 192,
                 "topics": [
                   "ai-agents",
                   "ai-workspace",
@@ -555,7 +555,7 @@
                 "open_issues": 24,
                 "owner": "allenai",
                 "repo": "s2orc",
-                "stars": 1098,
+                "stars": 1099,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:51:13.190Z"
@@ -1111,11 +1111,11 @@
             "id": 1119492821,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:58:02Z",
+            "last_commit": "2026-11-28T13:58:45Z",
             "open_issues": 1,
             "owner": "chrisryugj",
             "repo": "korean-law-mcp",
-            "stars": 2941,
+            "stars": 2942,
             "topics": [
               "case-law",
               "citation-verification",
@@ -1310,7 +1310,7 @@
             "open_issues": 1,
             "owner": "sboghossian",
             "repo": "master-claude-for-legal",
-            "stars": 80,
+            "stars": 81,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:13.190Z"
@@ -1507,6 +1507,33 @@
         },
         {
           "node_type": "item",
+          "title": "LegalContext MCP",
+          "description": "Open-source MCP server bridging law firm document management systems with AI assistants.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "LegalContext is an open-source Model Context Protocol (MCP) server that creates a secure, standardized bridge between law firms' document management systems (specifically Clio) and AI assistants (starting with Claude Desktop)",
+            "homepage": "https://protomated.com/products/legal-context",
+            "id": 957463244,
+            "language": "TypeScript",
+            "license": "MPL-2.0",
+            "last_commit": "2026-05-01T09:26:12Z",
+            "open_issues": 1,
+            "owner": "protomated",
+            "repo": "legal-context-ce",
+            "stars": 32,
+            "topics": [
+              "clio",
+              "dms",
+              "legal",
+              "legaltech",
+              "mcp-server"
+            ]
+          },
+          "first_seen": "2026-09-01T11:49:19.776Z"
+        },
+        {
+          "node_type": "item",
           "title": "Emilie",
           "description": "[🇨🇭 Switzerland] Swiss sovereign legal AI; Mike fork extended with MCP client and local Apertus model support.",
           "children": [],
@@ -1525,33 +1552,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:13.190Z"
-        },
-        {
-          "node_type": "item",
-          "title": "LegalContext MCP",
-          "description": "Open-source MCP server bridging law firm document management systems with AI assistants.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "LegalContext is an open-source Model Context Protocol (MCP) server that creates a secure, standardized bridge between law firms' document management systems (specifically Clio) and AI assistants (starting with Claude Desktop)",
-            "homepage": "https://protomated.com/products/legal-context",
-            "id": 957463244,
-            "language": "TypeScript",
-            "license": "MPL-2.0",
-            "last_commit": "2026-05-01T09:26:12Z",
-            "open_issues": 1,
-            "owner": "protomated",
-            "repo": "legal-context-ce",
-            "stars": 31,
-            "topics": [
-              "clio",
-              "dms",
-              "legal",
-              "legaltech",
-              "mcp-server"
-            ]
-          },
-          "first_seen": "2026-09-01T11:49:19.776Z"
         },
         {
           "node_type": "item",
@@ -1638,7 +1638,7 @@
             "id": 1174441422,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T18:36:03Z",
+            "last_commit": "2026-11-28T12:40:15Z",
             "open_issues": 0,
             "owner": "Vaquill-AI",
             "repo": "vaquill-mcp",
@@ -2158,7 +2158,7 @@
             "id": 1250569639,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T22:45:56Z",
+            "last_commit": "2026-11-27T17:21:27Z",
             "open_issues": 1,
             "owner": "apiotrowski-afk",
             "repo": "commercial-legal-pl",
@@ -2238,8 +2238,8 @@
             "id": 22257580,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T16:48:12Z",
-            "open_issues": 1107,
+            "last_commit": "2026-11-28T15:39:43Z",
+            "open_issues": 1119,
             "owner": "freelawproject",
             "repo": "courtlistener",
             "stars": 1080,
@@ -2268,7 +2268,7 @@
             "open_issues": 4,
             "owner": "zoharbabin",
             "repo": "due-diligence-agents",
-            "stars": 139,
+            "stars": 140,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -2306,7 +2306,7 @@
             "id": 1260997792,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T08:32:54Z",
+            "last_commit": "2026-11-28T11:10:35Z",
             "open_issues": 1,
             "owner": "sure-scale",
             "repo": "doc-haus",
@@ -2624,7 +2624,7 @@
             "open_issues": 55,
             "owner": "accordproject",
             "repo": "template-archive",
-            "stars": 381,
+            "stars": 382,
             "topics": [
               "accord-project",
               "blockchain",
@@ -2990,7 +2990,7 @@
             "open_issues": 216,
             "owner": "OpenSignLabs",
             "repo": "OpenSign",
-            "stars": 7356,
+            "stars": 7363,
             "topics": [
               "digital-signature",
               "document-signing",
@@ -3107,8 +3107,8 @@
             "id": 1288555137,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T10:17:09Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-28T14:51:51Z",
+            "open_issues": 12,
             "owner": "sebastianfoerste",
             "repo": "micar-whitepaper-linter",
             "stars": 0,
@@ -3146,7 +3146,7 @@
             "id": 1256016809,
             "language": "TypeScript",
             "license": "EUPL-1.2",
-            "last_commit": "2026-11-27T15:51:24Z",
+            "last_commit": "2026-11-28T10:38:11Z",
             "open_issues": 9,
             "owner": "clarvia-org",
             "repo": "clarvia-graph",
@@ -3548,7 +3548,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 543818,
+            "stars": 544251,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3765,7 +3765,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:51:07.790Z",
+    "last_updated": "2026-11-28T15:42:23.611Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers, companies, datasets, and tools for the global legal ecosystem.",
@@ -3774,7 +3774,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-10-26T11:50:14Z",
-      "open_issues": 35,
+      "open_issues": 36,
       "owner": "Vaquill-AI",
       "repo": "awesome-legaltech",
       "stars": 277,
